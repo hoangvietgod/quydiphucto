@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:iron_sword"
+    },
+    {
+      "item": "quydiphucto:ghost_core"
+    },
+    {
+      "item": "quydiphucto:ghost_core"
+    }
+  ],
+  "result": {
+    "item": "quydiphucto:ghost_slayer_sword",
+    "count": 1
+  }
+}
