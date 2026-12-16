@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:ender_eye"
+    },
+    {
+      "item": "quydiphucto:ghost_core"
+    },
+    {
+      "item": "quydiphucto:ghost_core"
+    }
+  ],
+  "result": {
+    "item": "quydiphucto:yin_yang_eye",
+    "count": 1
+  }
+}
